@@ -1,0 +1,2 @@
+[console_scripts]
+taintp2x = taintp2x.cli:main

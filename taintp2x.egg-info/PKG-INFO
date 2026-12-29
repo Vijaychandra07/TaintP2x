@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: taintp2x
+Version: 0.1.0
+Summary: TaintP2X: Detecting Taint-Style Prompt-to-Anything Injection Vulnerabilities in LLM-Integrated Applications
+Requires-Python: >=3.10
+Requires-Dist: openai>=1.30.0
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: pydantic>=2.7.0
+Requires-Dist: rich>=13.7.0
+Requires-Dist: click>=8.1.7
